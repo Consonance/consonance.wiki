@@ -1,3 +1,5 @@
+This is the full set of documentation that will walk you through the full installation process and the various options you have for running work-flows. 
+
 ### End-User
 
 Download the Consonance Bash script from [github](https://github.com/Consonance/consonance/releases). 
