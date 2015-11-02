@@ -1,3 +1,7 @@
+### Coding
+
+Coding standards match those used in the [SeqWare project](https://seqware.github.io/docs/100-coding-standards/)
+
 ### Release Process
 
 Use the standard mvn release:prepare and mvn release:perform procedures with maven 3
