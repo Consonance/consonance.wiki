@@ -1,6 +1,8 @@
 ### Admin
 
-The administrator of the system is responsible for running three programs. They are
+Requirements include rabbitmq and postgres on a standard Ubuntu 14.04+ host. Setup procedures for these will be documented by way of a Dockerfile (TODO). The administrator of the system is responsible for running three programs.
+
+They are
 
 * web service: serves up content for the CLI does scheduling, this is backed by postgres
 * co-ordinator: splits up orders and processes worker heartbeats
@@ -10,7 +12,7 @@ All three implicitly require RabbitMQ and postgres. The username and passwords s
 
 ### Web Service
 
-1. Get the webservice jar
+1. Get the webservice jar from our [artifactory](https://seqwaremaven.oicr.on.ca/artifactory/simple/seqware-release/io/consonance/consonance-webservice/)
 2. Fill in the [config file](https://github.com/Consonance/consonance/blob/develop_2/consonance-webservice/run-fox.yml)
 3. Invoke the following
 
@@ -20,7 +22,7 @@ All three implicitly require RabbitMQ and postgres. The username and passwords s
     
 ### Co-ordinator and Provisoner
 
-1. Get the arch jar
+1. Get the arch jar from our [artifactory](http://seqwaremaven.oicr.on.ca/artifactory/simple/seqware-release/io/consonance/consonance-arch/)
 2. Fill in the [Consonance config file](https://raw.githubusercontent.com/Consonance/consonance/develop_2/consonance-arch/conf/config.json) at `~/.consonance/config`
 3. Fill in the [Youxia config file](https://github.com/CloudBindle/youxia#configuration) at `~/.youxia/config`
 4. Invoke the following two commands
