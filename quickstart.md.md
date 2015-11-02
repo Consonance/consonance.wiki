@@ -1,8 +1,8 @@
-# System Requirements 
+## System Requirements 
 
 Get a Ubuntu 14.04+ VM and [install Java 8](http://www.webupd8.org/2012/09/install-oracle-java-8-in-ubuntu-via-ppa.html). 
 
-# Consonance Install 
+## Consonance Install 
 
 Run the following commands on the command-line.
 
@@ -11,7 +11,7 @@ Run the following commands on the command-line.
 
 When prompted, enter your Consonance web service URL and access token as provided by your system administrator. 
 
-# Consonance Scheduling
+## Consonance Scheduling
 
 To schedule a workflow,
 
