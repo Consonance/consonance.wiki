@@ -23,4 +23,4 @@ To schedule a workflow,
 
 This schedules a workflow to run on an instance-type of m1.xlarge, the workflow that we will run is described by collab.cwl, the workflow run (i.e. inputs and outputs) is described by collab-cwl-job-pre.json, we will also be loading a file called node-engine.cwl into the working directory, and an AWS credential file at ~root/.aws/config (necessary for uploading files to S3).
 
-For further information, please consult the [non-quickstart documentation](non-quickstart.md). 
+For further information, please consult the [non-quickstart documentation](non-quickstart-users.md). 
