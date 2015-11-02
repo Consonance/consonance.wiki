@@ -1,6 +1,6 @@
 This is the full set of documentation that will walk you through the full installation process and the various options you have for running work-flows. 
 
-### End-User
+## Getting Started
 
 Download the Consonance Bash script from [github](https://github.com/Consonance/consonance/releases). 
 Put it on your PATH and run it to automatically download the client-jar (requirement of Java 8) and set up a config file.
@@ -22,9 +22,7 @@ Basic documentation is available through the command-line.
       --version     Print Consonance's version
       --metadata    Print metadata environment
 
-Examples of useful commands are:
-
-1. Scheduling a workflow
+### Scheduling a Workflow
 
     <pre>
     consonance run  --flavour m1.xlarge \
@@ -52,7 +50,7 @@ For example, to send a custom config file for the [dockstore-descriptor-launcher
     extra_files = cwl-launcher.config=/home/ubuntu/cwl-launcher.config=true
 
 
-2. Check on the status of a workflow
+### Check on the status of a workflow
 
     <pre>
     consonance status --job_uuid foobar-foobar-foobar
@@ -64,7 +62,7 @@ Extract individual fields (such as the stderr) with the following one-liner:
 
     consonance status --job_uuid foobar-foobar-foobar | python -c 'import sys, json; print json.load(sys.stdin)["stderr"]'
 
-#### Config File Format
+##### Config File Format
 
     [webservice]
     base_path = http://foo.bar:8080
