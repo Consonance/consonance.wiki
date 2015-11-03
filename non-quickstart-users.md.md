@@ -52,9 +52,11 @@ See the format for CWL on [github](https://github.com/common-workflow-language).
 Insert `--quiet` after `consonance` to run in quiet mode.
 
 Note that if you use the same extra files over and over again (e.g. all your workflows require provisioning to S3) you can describe them globally 
-for all workflow runs in your ~/.consonance/config. The format of this file follows [below](#config-file-format)
+for all workflow runs in your ~/.consonance/config. The format of this file is [above](#config-file-format)
 
-For example, to send a custom config file for the [dockstore-descriptor-launcher](https://github.com/CancerCollaboratory/dockstore-descriptor#the-config-file) in order to send results to an alternate S3 api, you will need:
+Finally, Consonance relies upon a standalone launcher for SeqWare and CWL tools which can be run independently. Some configuration for this tool is possible and the config file format for it is defined [here](https://github.com/CancerCollaboratory/dockstore-descriptor/blob/develop/README.md#the-config-file)
+
+To override, simply send a custom config file to the working directory. For example, to send a custom config file in order to send results to an alternate S3 api, you will need the following in your global config:
 
     extra_files = cwl-launcher.config=/home/ubuntu/cwl-launcher.config=true
 
@@ -71,7 +73,7 @@ Extract individual fields (such as the stderr) with the following one-liner:
     
 #### File Provisioning
 
-When specifying input files in the run descriptor ( collab-cwl-job-pre.json above  ) ftp, http, https, local files can all be used out of the box with no credentials (as long as they are not protected). 
+When specifying input files in the run descriptor ( `collab-cwl-job-pre.json` above  ) ftp, http, https, local files can all be used out of the box with no credentials (as long as they are not protected). 
 However, special credentials and config files are required for file provisioning from more exotic locations like those listed below.
  
 S3 supports both input and output files.
@@ -80,8 +82,15 @@ DCC-storage supports only input files.
 
 ##### S3 on AWS
 
-Input files from AWS S3 and and output files from AWS S3 can be provisioned if you provide your an ~/.aws/config with access and secret key.
-You can attach them on a per-job basis as above or define them globally in your config file. 
+Input files from AWS S3 and and output files from AWS S3 can be provisioned if you provide a ~/.aws/config with an access and secret key. The format for this file is provided in detail at [on AWS](https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-getting-started.html#config-settings-and-precedence) but an example would be as follows:
+
+    ubuntu@consonance-user:~/test_s3_on_collab$ cat ~/.aws/config 
+    [default]                                                                                    
+    aws_access_key_id     = foobar
+    aws_secret_access_key = foobar                             
+    region=us-east-1  
+
+You can attach them on a per-job basis as shown below or define them globally in your config file. 
 
     --extra-file /root/.aws/config=aws_config=false
 
@@ -110,13 +119,15 @@ cwl-launcher will look like the following
     [s3]
     endpoint = https://www.cancercollaboratory.org:9080
 
+The format of the AWS credentials matches AWS S3, but get an access code and secret key from your system administrator rather than from AWS. 
+
 ##### DCC-Storage on Ceph (cancercollaboratory.org)
 
 For the DCC-Storage system, you will need to provide a properties file for the DCC:
 
     --extra-file /icgc/dcc-storage/conf/application-amazon.properties=application-amazon.properties=false
     
-application-amazon.properties looks like 
+application-amazon.properties looks like the following:
 
     logging.level.org.icgc.dcc.storage.client=DEBUG
     logging.level.org.springframework.web.client.RestTemplate=DEBUG
