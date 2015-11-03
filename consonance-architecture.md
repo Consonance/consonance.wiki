@@ -10,3 +10,6 @@ The queues in the system are provided by Rabbitmq. The main things to note are a
 * the coordinator saves stdout and stderr from completed jobs
 * the container provisioner shuts down VMs from VMs that have no more work to do
 
+The worker relies upon the the [dockstore-descriptor-launcher](https://github.com/CancerCollaboratory/dockstore-descriptor) in order to run CWL tools. 
+
+The container provisioner relies upon the [Youxia](https://github.com/CloudBindle/youxia) library in order to abstract our interactions with AWS, Azure, and OpenStack (essentially creating VMs (on spot price markets if possible), maintaining a certain number of VMs, and then tearing them down). 
