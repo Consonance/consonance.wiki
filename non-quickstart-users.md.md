@@ -24,13 +24,12 @@ Basic documentation is available through the command-line.
 
 ### Scheduling a Workflow
 
-    <pre>
     consonance run  --flavour m1.xlarge \
         --image-descriptor collab.cwl \
         --run-descriptor collab-cwl-job-pre.json \
         --extra-file node-engine.cwl=node-engine.cwl=true \
         --extra-file /root/.aws/config=/home/ubuntu/.aws/config=false
-    </pre>
+
         
 This schedules a workflow to run on an instance-type of m1.xlarge, the workflow that we will run is described by collab.cwl, 
 the workflow run (i.e. inputs and outputs) is described by collab-cwl-job-pre.json, we will also be loading a file called node-engine.cwl 
@@ -52,9 +51,7 @@ For example, to send a custom config file for the [dockstore-descriptor-launcher
 
 ### Check on the status of a workflow
 
-    <pre>
     consonance status --job_uuid foobar-foobar-foobar
-    </pre>
 
 This checks on the status of a workflow. 
 
