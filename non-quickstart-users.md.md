@@ -22,6 +22,16 @@ Basic documentation is available through the command-line.
       --version     Print Consonance's version
       --metadata    Print metadata environment
 
+### Config File Format
+
+The Consonance command-line has a small config file indicating which Consonance web service it connects with and what files to instantiate on every worker host that is created. 
+
+    [webservice]
+    base_path = http://foo.bar:8080
+    token = foobar 
+    
+    extra_files =/root/.aws/credentials=/home/ubuntu/.aws/config=false,node-engine.cwl=node-engine.cwl=true
+
 ### Scheduling a Workflow
 
     consonance run  --flavour m1.xlarge \
@@ -58,14 +68,6 @@ This checks on the status of a workflow.
 Extract individual fields (such as the stderr) with the following one-liner:
 
     consonance status --job_uuid foobar-foobar-foobar | python -c 'import sys, json; print json.load(sys.stdin)["stderr"]'
-
-##### Config File Format
-
-    [webservice]
-    base_path = http://foo.bar:8080
-    token = foobar 
-    
-    extra_files =/root/.aws/credentials=/home/ubuntu/.aws/config=false,node-engine.cwl=node-engine.cwl=true
     
 #### File Provisioning
 
