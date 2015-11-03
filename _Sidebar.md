@@ -1,8 +1,8 @@
-[Quickstart for Users](quickstart.md)
+[Quickstart for Users](quickstart)
 
-[Non-quickstart for Users](non-quickstart-users.md)
+[Non-quickstart for Users](non-quickstart-users)
 
-[Developers](developers.md)
+[Developers](developers)
 
-[Administrators](administrators.md)
+[Administrators](administrators)
 
