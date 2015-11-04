@@ -1,10 +1,10 @@
 ### Admin
 
-Requirements include rabbitmq and postgres on a standard Ubuntu 14.04+ host. Setup procedures for are documented by way of a docker-compose.yml. Please see [container-admin](https://github.com/Consonance/consonance/tree/develop_2/container-admin)  The administrator of the system is responsible for running three programs.
+Requirements include rabbitmq and postgres on a standard Ubuntu 14.04+ host. Setup requirements are documented by way of a [docker compose description](https://docs.docker.com/compose/). Treat this as a set of guidelines for what services are required, but do not adhere to the rather lax security setup religiously. 
 
-They are
+The administrator of the system is responsible for running and maintaining the following three programs:
 
-* web service: serves up content for the CLI does scheduling, this is backed by postgres
+* web service: serves up content for the CLI does scheduling
 * co-ordinator: splits up orders and processes worker heartbeats
 * container provisioner: creates VM and configures them with workflows and containers to run workflows
 
