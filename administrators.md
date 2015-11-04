@@ -1,6 +1,6 @@
 ### Admin
 
-Requirements include rabbitmq and postgres on a standard Ubuntu 14.04+ host. Setup requirements are documented by way of a [docker compose description](https://docs.docker.com/compose/). Treat this as a set of guidelines for what services are required, but do not adhere to the rather lax security setup religiously. 
+Requirements include rabbitmq and postgres on a standard Ubuntu 14.04+ host. Setup requirements are documented by way of a [docker compose description](https://docs.docker.com/compose/) at [container-admin](https://github.com/Consonance/consonance/tree/develop_2/container-admin). Treat this as a set of guidelines for what services are required, but do not adhere to the rather lax security setup religiously. 
 
 The administrator of the system is responsible for running and maintaining the following three programs:
 
