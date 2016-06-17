@@ -1,4 +1,4 @@
-This is the full set of documentation that will walk you through the full installation process and the various options you have for running work-flows. 
+This is the full set of documentation that will walk you through the full installation process and the various options you have for running workflows. 
 
 ## Getting Started
 
