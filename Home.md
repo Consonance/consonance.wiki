@@ -3,9 +3,9 @@
 [![Build Status](https://travis-ci.org/Consonance/consonance.svg?branch=develop_2)](https://travis-ci.org/Consonance/consonance)
 [![Coverage Status](https://coveralls.io/repos/Consonance/consonance/badge.svg?branch=develop_2)](https://coveralls.io/r/Consonance/consonance?branch=develop)
 
-Consonance is an orchestration tool for running [SeqWare](https://seqware.github.io/) workflows and [Common Workflow Language](https://github.com/common-workflow-language/cwltool) tools.
+Consonance is an orchestration tool for running [Common Workflow Language](https://github.com/common-workflow-language/cwltool) tools.
 
-It allows you to schedule a set of SeqWare ini files or CWL json job orders, spinning up the necessary VMs on [AWS](https://aws.amazon.com/), Microsoft [Azure](https://azure.microsoft.com/), or [OpenStack](https://www.openstack.org/) via the [Youxia](https://github.com/CloudBindle/youxia) library for provisioning cloud-based VMs, and then tearing them down after all work is complete. 
+It allows you to schedule a set of CWL json job orders, spinning up the necessary VMs on [AWS](https://aws.amazon.com/), Microsoft [Azure](https://azure.microsoft.com/), or [OpenStack](https://www.openstack.org/) via the [Youxia](https://github.com/CloudBindle/youxia) library for provisioning cloud-based VMs, and then tearing them down after all work is complete. 
 
 We are currently [at work](https://github.com/Consonance/consonance/tree/develop_2) on Consonance 2.0 which supports CWL and allows users to submit a variety of jobs intended for a variety of instance types. 
 
